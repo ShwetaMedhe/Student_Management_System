@@ -44,6 +44,17 @@ StudentAPI/
 
 ---
 
+## 🔐 Authentication
+
+Use the login API to generate a JWT token.
+
+POST /api/auth/login
+
+Provide valid credentials to receive a JWT token, 
+which should be used to authorize API requests.
+
+---
+
 ## 📊 API Endpoints
 
 | Method | Endpoint          | Description      |
